@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04102e"/><stop offset="1" stop-color="#0b2a5e"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#ffe9a8"/><stop offset="0.45" stop-color="#ffb020"/><stop offset="1" stop-color="#e8590c"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <polygon fill="#f59e0b" opacity="0.9" points="256,18 292,110 368,42 352,140 452,104 398,190 492,196 416,252 486,316 392,306 430,398 342,348 330,448 272,362 214,448 202,348 114,398 152,306 58,316 128,252 52,196 146,190 92,104 192,140 176,42 252,110"/>
+  <circle cx="256" cy="216" r="118" fill="url(#orb)" stroke="#fff3c4" stroke-width="6"/>
+  <g fill="#d71919" font-family="sans-serif" font-size="52" font-weight="900" text-anchor="middle">
+    <text x="212" y="196">★</text><text x="300" y="196">★</text>
+    <text x="212" y="272">★</text><text x="300" y="272">★</text>
+  </g>
+  <rect x="22" y="372" width="468" height="118" rx="22" fill="#030a20" stroke="#ffbe28" stroke-width="5"/>
+  <text x="256" y="442" font-family="Arial Black, Arial, sans-serif" font-size="64" font-style="italic" font-weight="900" text-anchor="middle" fill="#ffd84d" stroke="#190800" stroke-width="3">CHEIKBI</text>
+  <text x="256" y="478" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="8" text-anchor="middle" fill="#8ce1ff">CONNECT</text>
+</svg>
